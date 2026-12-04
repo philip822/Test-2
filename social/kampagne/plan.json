@@ -2,14 +2,13 @@
  {
   "id": "b01-danke",
   "dueAt": "2026-12-26T18:00:00+01:00",
-  "type": "post",
+  "type": "reel",
   "text": "24 Tage. Mitten im Winter. Ihr seid jeden Tag ein Stück weiter ins Wasser gegangen – danke, dass ihr mitgeschwommen seid. 🌊\n\nNoch nicht bei der Verlosung dabei? Bis morgen, 27.12., 23:59 Uhr dein Lieblingstürchen unter den Post vom 24.12. schreiben. Wir verlosen drei signierte Bücher. Bedingungen: ertl-apps.de/verlosung\n\nUnd danach? Nicht raus aus dem Wasser. Am 1. Januar geht’s weiter. 🏊\n\nEuer Michael\n\n#24tageinswasser #danke #gewohnheiten #buchempfehlung #persönlichkeitsentwicklung",
   "assets": [
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b01-danke-1.jpg"
+   "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b01-danke.mp4"
   ],
-  "alts": [
-   "Ihr seid geschwommen. Danke. Verlosung bis 27.12."
-  ]
+  "alts": [],
+  "ready": false
  },
  {
   "id": "b02-gewinner",
@@ -21,25 +20,19 @@
   ],
   "alts": [
    "Die Gewinner der Verlosung stehen fest"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "b03-vorsatz-ziel",
   "dueAt": "2026-12-29T18:00:00+01:00",
-  "type": "post",
-  "text": "Draußen ist es kalt. Drinnen werden Vorsätze gefasst. 🌊\n\nVorsatz: „Ich will gesünder leben.“\nZiel: „Jeden Morgen 40 Liegestütze, noch vor dem Bad.“\n\nDer Unterschied? Ein Ziel hat einen Tag, eine Uhrzeit und eine Zahl. Ein Vorsatz hat nur ein Gefühl.\n\nWisch durch 👉 und schreib uns deinen Vorsatz – wir machen ein Ziel daraus.\n\nEuer Michael\n\n#januarimwasser #vorsätze2027 #ziele #gewohnheiten #persönlichkeitsentwicklung #buchempfehlung",
+  "type": "reel",
+  "text": "Draußen ist es kalt. Drinnen werden Vorsätze gefasst. 🌊\n\nVorsatz: „Ich will gesünder leben.“\nZiel: „Jeden Morgen 40 Liegestütze, noch vor dem Bad.“\n\nDer Unterschied? Ein Ziel hat einen Tag, eine Uhrzeit und eine Zahl. Ein Vorsatz hat nur ein Gefühl.\n\nSchreib uns deinen Vorsatz – wir machen ein Ziel daraus.\n\nEuer Michael\n\n#januarimwasser #vorsätze2027 #ziele #gewohnheiten #persönlichkeitsentwicklung #buchempfehlung",
   "assets": [
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b03-vorsatz-ziel-1.jpg",
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b03-vorsatz-ziel-2.jpg",
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b03-vorsatz-ziel-3.jpg",
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b03-vorsatz-ziel-4.jpg"
+   "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b03-vorsatz-ziel.mp4"
   ],
-  "alts": [
-   "Vorsatz oder Ziel?",
-   "Drei Beispiele: Vorsatz gegen Ziel",
-   "Ein Ziel hat einen Tag, eine Uhrzeit und eine Zahl",
-   "Schreib uns deinen Vorsatz – Buchcover"
-  ]
+  "alts": [],
+  "ready": false
  },
  {
   "id": "b04-mitmachen",
@@ -51,7 +44,8 @@
   ],
   "alts": [
    "Schreib uns deinen Vorsatz – Michael macht ein Ziel daraus"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "b05-silvester",
@@ -59,27 +53,21 @@
   "type": "reel",
   "text": "Dieses Jahr nicht duschen. Schwimmen. 🌊\n\nNicht über das Wasser nachdenken – reingehen. Wir sehen uns am 1. Januar: 4 Wochen „Januar im Wasser“.\n\nKommt gut rüber!\nEuer Michael & Philip\n\n#silvester #neuesjahr #vorsätze2027 #januarimwasser #buchempfehlung",
   "assets": [
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b05-silvester.mp4"
+   "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b05-silvester.mp4"
   ],
-  "alts": []
+  "alts": [],
+  "ready": false
  },
  {
   "id": "b06-start",
   "dueAt": "2027-01-01T12:00:00+01:00",
-  "type": "post",
+  "type": "reel",
   "text": "🌊 Tag 1 · Kopf unter.\n\nIm Advent seid ihr Grad für Grad reingegangen. Jetzt seid ihr drin – und wir bleiben im Wasser.\n\nIm Januar: 4 Wochen, 4 Themen aus dem Buch. Gesundheit, Geld, Miteinander, du selbst. Jeden Mittwoch eine Mini-Challenge, jeden Samstag der Wochen-Check.\n\n👉 Kommentiere „Drin“, wenn du dabei bist.\n📱 Als Bahn anlegen und abhaken: kostenlose App „Schwimmen – Begleiter zum Buch“\n\nFrohes neues Jahr!\nEuer Michael\n\n#januarimwasser #vorsätze2027 #ziele #gewohnheiten #persönlichkeitsentwicklung #buchempfehlung",
   "assets": [
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b06-start-1.jpg",
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b06-start-2.jpg",
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b06-start-3.jpg",
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b06-start-4.jpg"
+   "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b06-start.mp4"
   ],
-  "alts": [
-   "Januar im Wasser – Tag 1, Kopf unter",
-   "Woche 1 Gesundheit, Woche 2 Geld, Woche 3 Miteinander, Woche 4 Du selbst",
-   "Jeden Mittwoch eine Mini-Challenge",
-   "Ziel als Bahn in der App anlegen"
-  ]
+  "alts": [],
+  "ready": false
  },
  {
   "id": "b07-gesundheit",
@@ -97,7 +85,8 @@
    "01 Wasser zuerst",
    "02 Liegestütze vor dem Bad",
    "03 Die tiefe Hocke"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "b08-ch-wasser",
@@ -105,33 +94,32 @@
   "type": "reel",
   "text": "✅ Challenge der Woche: Ein großes Glas Wasser, bevor der Kaffee kommt – 7 Tage lang.\n\nStell dir das Glas abends schon hin. Dann ist es morgens das Erste, was du siehst.\n\n👉 Kommentiere „Dabei“.\n📱 Als Bahn anlegen und abhaken: kostenlose App „Schwimmen – Begleiter zum Buch“\n\nEuer Michael\n\n#januarimwasser #vorsätze2027 #ziele #gewohnheiten #persönlichkeitsentwicklung #buchempfehlung",
   "assets": [
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b08-ch-wasser.mp4"
+   "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b08-ch-wasser.mp4"
   ],
-  "alts": []
+  "alts": [],
+  "ready": false
  },
  {
   "id": "b09-dranbleiben",
   "dueAt": "2027-01-08T18:00:00+01:00",
-  "type": "post",
+  "type": "reel",
   "text": "Mitte Januar geben die meisten ihre Vorsätze auf. Du nicht. 💪\n\nNicht, weil du mehr Willen hast. Sondern weil du ein Ziel hast statt eines Vorsatzes: einen Tag, eine Uhrzeit, eine Zahl.\n\nWer ist noch im Wasser? 🏊 in die Kommentare.\n\nEuer Michael\n\n#januarimwasser #dranbleiben #gewohnheiten #ziele #buchempfehlung",
   "assets": [
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b09-dranbleiben-1.jpg"
+   "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b09-dranbleiben.mp4"
   ],
-  "alts": [
-   "Mitte Januar geben die meisten auf. Du nicht."
-  ]
+  "alts": [],
+  "ready": false
  },
  {
   "id": "b10-check1",
   "dueAt": "2027-01-09T11:00:00+01:00",
-  "type": "post",
+  "type": "reel",
   "text": "Wochen-Check 1 🏊\n\nWer hat die Challenge diese Woche durchgezogen? Ein 🏊 in die Kommentare – und wenn’s nicht geklappt hat: einfach heute wieder rein. Schwimmen lernt man nicht in einer Woche.\n\nNächste Woche: Geld.\n\nEuer Michael\n\n#januarimwasser #vorsätze2027 #ziele #gewohnheiten #persönlichkeitsentwicklung #buchempfehlung",
   "assets": [
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b10-check1-1.jpg"
+   "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b10-check1.mp4"
   ],
-  "alts": [
-   "Wochen-Check 1: Wer ist noch im Wasser?"
-  ]
+  "alts": [],
+  "ready": false
  },
  {
   "id": "b11-geld",
@@ -149,7 +137,8 @@
    "01 Dein Stundenlohn",
    "02 Deine Zahl – das 25-Fache der Jahresausgaben",
    "03 Der Faktor 2"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "b12-ch-zahl",
@@ -157,21 +146,21 @@
   "type": "reel",
   "text": "✅ Challenge der Woche: Rechne deine Zahl aus.\n\nMonatsausgaben × 12 × 25 = so viel bräuchtest du ungefähr, um nicht mehr arbeiten zu müssen (die Vier-Prozent-Regel aus dem Buch). Keine Anlageberatung – aber eine Zahl, die vieles klarer macht.\n\n👉 Kommentiere „Gerechnet“, wenn du’s gemacht hast. Die Zahl selbst bleibt natürlich bei dir.\n\nEuer Michael\n\n#januarimwasser #vorsätze2027 #ziele #gewohnheiten #persönlichkeitsentwicklung #buchempfehlung",
   "assets": [
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b12-ch-zahl.mp4"
+   "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b12-ch-zahl.mp4"
   ],
-  "alts": []
+  "alts": [],
+  "ready": false
  },
  {
   "id": "b10-check2",
   "dueAt": "2027-01-16T11:00:00+01:00",
-  "type": "post",
+  "type": "reel",
   "text": "Wochen-Check 2 🏊\n\nWer hat die Challenge diese Woche durchgezogen? Ein 🏊 in die Kommentare – und wenn’s nicht geklappt hat: einfach heute wieder rein. Schwimmen lernt man nicht in einer Woche.\n\nNächste Woche: Miteinander.\n\nEuer Michael\n\n#januarimwasser #vorsätze2027 #ziele #gewohnheiten #persönlichkeitsentwicklung #buchempfehlung",
   "assets": [
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b10-check2-1.jpg"
+   "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b10-check2.mp4"
   ],
-  "alts": [
-   "Wochen-Check 2: Wer ist noch im Wasser?"
-  ]
+  "alts": [],
+  "ready": false
  },
  {
   "id": "b14-miteinander",
@@ -189,7 +178,8 @@
    "01 Zuhören, um zu verstehen",
    "02 Die 3S-Regel",
    "03 Ungeteilte Zeit"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "b15-ch-handy",
@@ -197,21 +187,21 @@
   "type": "reel",
   "text": "✅ Challenge der Woche: Eine Stunde ohne Handy – mit einem Menschen, der dir wichtig ist.\n\nHandy in einen anderen Raum, nicht nur umdrehen. Eine Stunde reicht.\n\n👉 Kommentiere „Dabei“.\n📱 Als Bahn anlegen und abhaken: kostenlose App „Schwimmen – Begleiter zum Buch“\n\nEuer Michael\n\n#januarimwasser #vorsätze2027 #ziele #gewohnheiten #persönlichkeitsentwicklung #buchempfehlung",
   "assets": [
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b15-ch-handy.mp4"
+   "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b15-ch-handy.mp4"
   ],
-  "alts": []
+  "alts": [],
+  "ready": false
  },
  {
   "id": "b10-check3",
   "dueAt": "2027-01-23T11:00:00+01:00",
-  "type": "post",
+  "type": "reel",
   "text": "Wochen-Check 3 🏊\n\nWer hat die Challenge diese Woche durchgezogen? Ein 🏊 in die Kommentare – und wenn’s nicht geklappt hat: einfach heute wieder rein. Schwimmen lernt man nicht in einer Woche.\n\nNächste Woche: Du selbst.\n\nEuer Michael\n\n#januarimwasser #vorsätze2027 #ziele #gewohnheiten #persönlichkeitsentwicklung #buchempfehlung",
   "assets": [
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b10-check3-1.jpg"
+   "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b10-check3.mp4"
   ],
-  "alts": [
-   "Wochen-Check 3: Wer ist noch im Wasser?"
-  ]
+  "alts": [],
+  "ready": false
  },
  {
   "id": "b17-selbst",
@@ -229,7 +219,8 @@
    "01 Das Fremdbild",
    "02 Der Wertekompass",
    "03 Dankbarkeit"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "b18-ch-werte",
@@ -237,24 +228,20 @@
   "type": "reel",
   "text": "✅ Challenge der Woche: dein Wertekompass.\n\nSchreib 10 Dinge auf, die dir im Leben wichtig sind. Dann streich, bis nur 3 übrig sind. Der Reiz liegt nicht im Aufschreiben, sondern im Streichen.\n\n👉 Verrätst du uns eins deiner drei? Ab in die Kommentare.\n\nEuer Michael\n\n#januarimwasser #vorsätze2027 #ziele #gewohnheiten #persönlichkeitsentwicklung #buchempfehlung",
   "assets": [
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b18-ch-werte.mp4"
+   "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b18-ch-werte.mp4"
   ],
-  "alts": []
+  "alts": [],
+  "ready": false
  },
  {
   "id": "b19-rueckblick",
   "dueAt": "2027-01-30T11:00:00+01:00",
-  "type": "post",
+  "type": "reel",
   "text": "31 Tage im Wasser. Was bleibt? 🌊\n\nNicht jede Challenge wird zur Gewohnheit – muss sie auch nicht. Wenn du aus dem Januar ein einziges Ziel mitnimmst, das hält, hat es sich gelohnt.\n\nUnser Vorschlag für den Februar: ein Ziel pro Monat. Mit Tag, Uhrzeit und Zahl.\n\nDanke, dass ihr dabei wart!\n\n📘 Mehr davon im Buch – Link in der Bio\n📱 Als Bahn anlegen und abhaken: kostenlose App „Schwimmen – Begleiter zum Buch“\n\nEuer Michael\n\n#januarimwasser #vorsätze2027 #ziele #gewohnheiten #persönlichkeitsentwicklung #buchempfehlung",
   "assets": [
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b19-rueckblick-1.jpg",
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b19-rueckblick-2.jpg",
-   "https://raw.githubusercontent.com/philip822/Test-2/main/social/kampagne/b19-rueckblick-3.jpg"
+   "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b19-rueckblick.mp4"
   ],
-  "alts": [
-   "31 Tage im Wasser – was bleibt?",
-   "Bleib drin: ein Ziel pro Monat",
-   "Mehr davon im Buch – Buchcover"
-  ]
+  "alts": [],
+  "ready": false
  }
 ]
