@@ -1,0 +1,119 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:#000;font-family:'Inter Display','Inter',sans-serif;position:relative;-webkit-font-smoothing:antialiased}
+.g{position:absolute;left:0;right:0;text-align:center}
+.k{font:600 34px 'Inter';color:#86868b;letter-spacing:.01em;margin-bottom:14px}
+.l{display:block;font-weight:700;font-size:104px;line-height:1.04;letter-spacing:-.035em;color:#1d1d1f;will-change:transform,opacity,filter}
+.gr{background:linear-gradient(95deg,#147a4a 0%,#2fa45a 45%,#8cc63f 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.grd{background:linear-gradient(95deg,#d8ec3d 0%,#9be15d 50%,#5fd6a0 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.w{color:#f5f5f7}
+#stage{position:absolute;inset:0;perspective:2200px;perspective-origin:50% 40%}
+#phone{position:absolute;left:158px;top:560px;width:764px;height:1602px;border-radius:124px;background:#1d1d1f;padding:22px;
+ box-shadow:0 0 0 2px #3a3a3c inset,0 0 0 1px #48484a,0 70px 140px rgba(0,0,0,.28),0 20px 40px rgba(0,0,0,.18);transform-origin:50% 30%;will-change:transform}
+#screen{position:relative;width:720px;height:1558px;border-radius:102px;overflow:hidden;background:#fbfbfd}
+#screen img.pg{position:absolute;left:0;top:92px;width:720px;will-change:transform}
+#status{position:absolute;left:0;top:0;width:720px;height:92px;background:#fbfbfd;z-index:5}
+#status .t{position:absolute;left:78px;top:30px;font:600 30px 'Inter';color:#000;letter-spacing:-.01em}
+#island{position:absolute;left:50%;top:20px;width:196px;height:56px;margin-left:-98px;border-radius:30px;background:#000}
+#status svg{position:absolute;right:58px;top:34px}
+#tap{position:absolute;border-radius:50%;background:rgba(0,0,0,.22);z-index:6;pointer-events:none}
+#end{position:absolute;inset:0}
+#icon{position:absolute;left:50%;top:520px;width:230px;height:230px;margin-left:-115px;border-radius:52px;box-shadow:0 30px 60px rgba(0,0,0,.18)}
+#en1{top:810px}#en2{top:900px}#en3{top:1150px}#en4{top:1300px}
+.pill{display:inline-block;background:#1d1d1f;color:#fff;font:600 40px 'Inter';padding:26px 54px;border-radius:999px;letter-spacing:-.01em}
+.fine{font:500 32px 'Inter';color:#6e6e73;line-height:1.45}
+</style></head><body>
+<div id="stage"><div id="phone"><div id="screen">
+ <div id="status"><div class="t">9:41</div><div id="island"></div>
+  <svg width="150" height="28" viewBox="0 0 150 28"><g fill="#000"><rect x="0" y="16" width="7" height="10" rx="2"/><rect x="11" y="11" width="7" height="15" rx="2"/><rect x="22" y="6" width="7" height="20" rx="2"/><rect x="33" y="1" width="7" height="25" rx="2"/>
+  <path d="M62 9a20 20 0 0 1 28 0l-3 3a16 16 0 0 0-22 0zM67 15a12 12 0 0 1 18 0l-3 3a8 8 0 0 0-12 0zM72 21a4 4 0 0 1 8 0l-4 4z"/>
+  <rect x="100" y="3" width="42" height="22" rx="7" fill="none" stroke="#000" stroke-opacity=".4" stroke-width="2"/><rect x="104" y="7" width="31" height="14" rx="4"/><rect x="144" y="10" width="3" height="8" rx="1.5" fill-opacity=".4"/></g></svg></div>
+ <div id="pages"></div><div id="tap"></div>
+</div></div></div>
+<div id="texts"></div>
+<div id="end"><img id="icon" src="../ig2/scr/icon.png">
+ <div class="g" id="en1"><span class="l" style="font-size:60px;font-weight:600;letter-spacing:-.02em">Tennis Season Coach</span></div>
+ <div class="g" id="en2"><span class="l gr" style="font-size:120px">Trainiere<br>mit Plan.</span></div>
+ <div class="g" id="en3"><span class="pill">Jetzt im App Store</span></div>
+ <div class="g" id="en4"><div class="fine">Für Trainer und Spieler.<br>Trainer: 3 Monate Pro gratis – ertl-apps.de/trainer3</div></div>
+</div>
+<script>
+const M=__META__;
+const S=720/390, ST=92;
+const ids=['form0','form1','form2','formtall','plantall','kartentall','live0','live1','live2','live3','spieler','lena0','lena1','lena2','lena3','lena4','lena5'];
+const pages=document.getElementById('pages'),IMG={};
+for(const id of ids){const i=document.createElement('img');i.className='pg';i.src='img/'+id+'.jpg';i.style.opacity=0;pages.appendChild(i);IMG[id]=i}
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const lin=(t,a,b)=>cl((t-a)/(b-a));
+const eo3=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eox=x=>x>=1?1:1-Math.pow(2,-10*x);
+const back=x=>{const c=1.4,c3=c+1;return 1+c3*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const mix=(a,b,p)=>a+(b-a)*p;
+function rgb(a,b,p){return `rgb(${a.map((v,i)=>Math.round(mix(v,b[i],p))).join(',')})`}
+// segments: id,t0,t1,enter,scroll(t) in css px
+const SEG=[
+ ['form0',3.0,4.48,'none',()=>0],['form1',4.48,4.98,'none',()=>0],['form2',4.98,5.2,'none',()=>0],
+ ['formtall',5.2,6.15,'none',t=>eio(lin(t,5.2,5.85))*300],
+ ['plantall',6.15,9.0,'push',t=>eio(lin(t,6.75,8.85))*2050],
+ ['kartentall',9.0,13.0,'push',t=>eio(lin(t,9.6,12.8))*2700],
+ ['live0',13.0,14.0,'push',()=>0],['live1',14.0,15.0,'none',()=>0],['live2',15.0,16.0,'none',()=>0],['live3',16.0,17.1,'none',()=>0],
+ ['spieler',17.1,18.05,'push',()=>0],
+ ['lena0',18.05,18.78,'push',()=>0],['lena1',18.78,19.18,'none',()=>0],['lena2',19.18,19.58,'none',()=>0],['lena3',19.58,19.98,'none',()=>0],['lena4',19.98,20.38,'none',()=>0],['lena5',20.38,99,'none',()=>0]];
+const TAPS=[[4.4,M.form_taps[0],0],[4.9,M.form_taps[1],0],[6.0,M.form_btn,300],[17.75,M.lena_tap,0]].concat(M.lena_taps.map((p,i)=>[18.7+i*.4,p,0]));
+// text groups
+const G=[
+ {top:700,lines:[['Deine Saison.','w'],['Neu gedacht.','grd']],tin:.25,tout:2.55,stag:.7,big:1},
+ {top:210,k:'Saisonplanung',lines:[['Trainingstage','' ],['antippen.','gr']],tin:3.35,tout:5.9},
+ {top:210,k:'Automatisch',lines:[['22 Wochen.',''],['Fertig geplant.','gr']],tin:6.3,tout:8.85},
+ {top:210,k:'Übungen',lines:[['Über 100',''],['Übungskarten.','gr']],tin:9.2,tout:12.85},
+ {top:210,k:'Live-Training',lines:[['Auf dem Platz.','w'],['Mit Timer.','grd']],tin:13.25,tout:16.95},
+ {top:210,k:'Spielerprofile',lines:[['Jeder Spieler.',''],['Sein Signature-Schlag.','gr']],tin:17.3,tout:21.35,fs:88},
+];
+const TX=document.getElementById('texts');
+for(const g of G){const d=document.createElement('div');d.className='g';d.style.top=g.top+'px';
+ if(g.k){const k=document.createElement('div');k.className='k';k.textContent=g.k;d.appendChild(k);g.kel=k}
+ g.els=g.lines.map(([s,c])=>{const e=document.createElement('span');e.className='l '+c;e.textContent=s;if(g.fs)e.style.fontSize=g.fs+'px';if(g.big)e.style.fontSize='120px';d.appendChild(e);return e});
+ TX.appendChild(d);g.el=d}
+function anim(el,t,tin,tout,dy=34){
+ const a=eo3(lin(t,tin,tin+.7)), o=lin(t,tout,tout+.35);
+ el.style.opacity=a*(1-o); el.style.transform=`translateY(${(1-a)*dy-o*24}px)`; el.style.filter=`blur(${(1-a)*10+o*6}px)`}
+const phone=document.getElementById('phone'),tap=document.getElementById('tap');
+function render(t){
+ // background
+ const L=[245,245,247],D=[0,0,0];
+ let p=t<13?lin(t,2.7,3.1):t<17?1-lin(t,13.0,13.4):lin(t,17.0,17.4);
+ document.body.style.background=rgb(D,L,p);
+ document.querySelectorAll('.k').forEach(k=>k.style.color=p<.5?'#a1a1a6':'#86868b');
+ // texts
+ for(const g of G){g.els.forEach((e,i)=>anim(e,t,g.tin+i*(g.stag||.14),g.tout));if(g.kel)anim(g.kel,t,g.tin-.08,g.tout,20);
+  if(g.big){const s=1+eio(lin(t,2.3,3.0))*.12;g.el.style.transform=`scale(${s})`}}
+ // phone transform
+ const ein=eox(lin(t,3.0,4.2)), eout=lin(t,21.45,22.1);
+ let ty=(1-ein)*1500+Math.pow(eout,2)*1500, rx=(1-ein)*32, sc=.9+.1*ein-eout*.08;
+ let ry=Math.sin(t*.55)*2.2, fy=Math.sin(t*.8)*6;
+ // live zoom
+ const z=eio(lin(t,13.7,14.7))*(1-eio(lin(t,16.1,16.9)));
+ sc*=1+z*.55; ty+=z*120;
+ phone.style.transformOrigin=`${22+150*S}px ${22+ST+70*S}px`;
+ phone.style.transform=`translateY(${ty+fy}px) rotateX(${rx}deg) rotateY(${ry}deg) scale(${sc})`;
+ phone.style.opacity=t<2.9||t>22.1?0:1;
+ // screen
+ for(const id of ids)IMG[id].style.opacity=0;
+ let i=SEG.findIndex(s=>t>=s[1]&&t<s[2]);if(i<0)i=0;
+ const s=SEG[i];const show=(seg,x,sh=0)=>{const im=IMG[seg[0]];const sc=seg[4](Math.min(t,seg[2]-.001));
+  im.style.opacity=1;im.style.zIndex=sh?1:2;im.style.transform=`translate(${x}px,${-sc*S}px)`;im.style.filter=sh?`brightness(${1-sh*.15})`:'none'};
+ if(s[3]==='push'&&t<s[1]+.45&&i>0){const q=eio(lin(t,s[1],s[1]+.45));const pr=SEG[i-1];
+  const im=IMG[pr[0]];const psc=pr[4](pr[2]-.001);im.style.opacity=1;im.style.zIndex=1;im.style.transform=`translate(${-216*q}px,${-psc*S}px)`;im.style.filter=`brightness(${1-q*.2})`;
+  show(s,720*(1-q))} else show(s,0);
+ // tap
+ tap.style.opacity=0;
+ for(const [tt,pt,scr] of TAPS){if(t>=tt-.06&&t<tt+.5){const q=lin(t,tt-.06,tt+.5);const r=mix(26,70,eo3(q));
+  tap.style.width=tap.style.height=2*r+'px';tap.style.left=(pt[0]*S-r)+'px';tap.style.top=(ST+(pt[1]-scr)*S-r)+'px';tap.style.opacity=(q<.15?q/.15:1-(q-.15)/.85)*.9}}
+ // end card
+ const ic=back(lin(t,21.85,22.55));
+ const icon=document.getElementById('icon');icon.style.opacity=lin(t,21.85,22.1);icon.style.transform=`scale(${.6+.4*ic})`;
+ anim(document.querySelector('#en1 .l'),t,22.25,99);anim(document.querySelector('#en2 .l'),t,22.55,99,40);
+ anim(document.querySelector('#en3 .pill'),t,23.05,99);anim(document.querySelector('#en4 .fine'),t,23.4,99);
+}
+window.render=render;render(0);
+</script></body></html>
