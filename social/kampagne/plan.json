@@ -8,7 +8,7 @@
    "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b01-danke.mp4"
   ],
   "alts": [],
-  "ready": false
+  "ready": true
  },
  {
   "id": "b02-gewinner",
@@ -32,7 +32,7 @@
    "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b03-vorsatz-ziel.mp4"
   ],
   "alts": [],
-  "ready": false
+  "ready": true
  },
  {
   "id": "b04-mitmachen",
@@ -56,7 +56,7 @@
    "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b05-silvester.mp4"
   ],
   "alts": [],
-  "ready": false
+  "ready": true
  },
  {
   "id": "b06-start",
@@ -67,7 +67,7 @@
    "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b06-start.mp4"
   ],
   "alts": [],
-  "ready": false
+  "ready": true
  },
  {
   "id": "b07-gesundheit",
@@ -97,7 +97,7 @@
    "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b08-ch-wasser.mp4"
   ],
   "alts": [],
-  "ready": false
+  "ready": true
  },
  {
   "id": "b09-dranbleiben",
@@ -108,7 +108,7 @@
    "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b09-dranbleiben.mp4"
   ],
   "alts": [],
-  "ready": false
+  "ready": true
  },
  {
   "id": "b10-check1",
@@ -119,7 +119,7 @@
    "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b10-check1.mp4"
   ],
   "alts": [],
-  "ready": false
+  "ready": true
  },
  {
   "id": "b11-geld",
@@ -149,7 +149,7 @@
    "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b12-ch-zahl.mp4"
   ],
   "alts": [],
-  "ready": false
+  "ready": true
  },
  {
   "id": "b10-check2",
@@ -160,7 +160,7 @@
    "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b10-check2.mp4"
   ],
   "alts": [],
-  "ready": false
+  "ready": true
  },
  {
   "id": "b14-miteinander",
@@ -190,7 +190,7 @@
    "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b15-ch-handy.mp4"
   ],
   "alts": [],
-  "ready": false
+  "ready": true
  },
  {
   "id": "b10-check3",
@@ -201,7 +201,7 @@
    "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b10-check3.mp4"
   ],
   "alts": [],
-  "ready": false
+  "ready": true
  },
  {
   "id": "b17-selbst",
@@ -231,7 +231,7 @@
    "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b18-ch-werte.mp4"
   ],
   "alts": [],
-  "ready": false
+  "ready": true
  },
  {
   "id": "b19-rueckblick",
@@ -242,6 +242,6 @@
    "https://raw.githubusercontent.com/philip822/Test-2/main/social/reels/b19-rueckblick.mp4"
   ],
   "alts": [],
-  "ready": false
+  "ready": true
  }
 ]

@@ -17,6 +17,40 @@ def silences(path):
 def dur_of(path):
     return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path], capture_output=True, text=True).stdout)
 
+
+def track_bed(track, total, sid, vpath):
+    """Cut a section of a real music track, fade, and duck it under the voice."""
+    SR = music.SR
+    D = dur_of(track)
+    # pick a different, deterministic section per reel (skip first 4 s intro, keep away from the end)
+    h = sum(ord(c) for c in sid)
+    span = max(1.0, D - total - 8)
+    off = 4 + (h * 7.3) % span
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{off:.2f}', '-t', f'{total:.2f}', '-i', track, '-f', 's16le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True).stdout
+    m = np.frombuffer(raw, dtype='<i2').reshape(-1, 2).astype(np.float64) / 32768.0
+    N = int(total * SR)
+    if len(m) < N: m = np.vstack([m, np.zeros((N - len(m), 2))])
+    m = m[:N]
+    # normalise music to about -20 dBFS RMS
+    rms = np.sqrt(np.mean(m ** 2)) + 1e-9
+    m *= 10 ** (-27 / 20) / rms
+    env = np.ones(N)
+    if vpath:
+        rawv = subprocess.run(['ffmpeg', '-v', 'error', '-i', vpath, '-f', 's16le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True).stdout
+        v = np.abs(np.frombuffer(rawv, dtype='<i2').astype(np.float64) / 32768.0)
+        win = int(0.05 * SR); k = np.ones(win) / win
+        ve = np.convolve(v, k, mode='same')
+        act = (ve > 0.02).astype(np.float64)
+        # hold + smooth (attack ~80 ms, release ~350 ms)
+        hold = int(0.25 * SR); act = np.convolve(act, np.ones(hold), mode='same') > 0
+        a = np.zeros(N); i0 = int(VOFF * SR); j0 = min(N, i0 + len(act)); a[i0:j0] = act[:j0 - i0]
+        duck = 1 - a * (1 - 10 ** (-9 / 20))   # -9 dB more under speech
+        sm = int(0.3 * SR); duck = np.convolve(duck, np.ones(sm) / sm, mode='same')
+        env *= duck
+    fi = int(0.6 * SR); fo = int(1.8 * SR)
+    env[:fi] *= np.linspace(0, 1, fi); env[-fo:] *= np.linspace(1, 0, fo)
+    return m * env[:, None]
+
 def timings(spec, vpath):
     lines = [s['vo'] for s in spec['scenes']]
     n = len(lines)
@@ -43,6 +77,14 @@ def timings(spec, vpath):
         starts = [0.0]
         for d in ds[:-1]: starts.append(starts[-1] + d)
         total = starts[-1] + ds[-1] + 0.6; D = None
+    MIN = {'phone': 2.4, 'court': 4.3, 'stat': 1.6, 'steps': 2.6, 'vs': 3.5}
+    for i in range(len(starts) - 1):
+        need = MIN.get(spec['scenes'][i]['type'], 0)
+        have = starts[i + 1] - starts[i]
+        if need > have:
+            d = need - have
+            for j in range(i + 1, len(starts)): starts[j] += d
+            total += d
     ends = starts[1:] + [total]
     # make sure end card has at least 3s
     if ends[-1] - starts[-1] < 3.0:
@@ -75,14 +117,22 @@ def render(sid, voice=True):
     os.replace(vid + '.tmp.mp4', vid); os.remove(run2)
     # audio
     SR = music.SR; N = int(total * SR)
-    m = music.make(total, spec.get('mood', 'drive'), seed=spec.get('seed', 3), end_at=starts[-1] + 0.2)
+    track = f"{ROOT}/music/{'tennis' if spec['brand'] == 'tennis' else 'book'}.mp3"
+    if os.path.exists(track):
+        m = track_bed(track, total, sid, vpath)
+    else:
+        m = music.make(total, spec.get('mood', 'drive'), seed=spec.get('seed', 3), end_at=starts[-1] + 0.2)
     wh = music.whoosh(starts[1:], total)
-    mixd = m * (0.30 if vpath else 0.62) + wh[:, None] * 0.6
+    mixd = m * (1.0 if os.path.exists(track) else (0.30 if vpath else 0.62)) + wh[:, None] * 0.35
     if vpath:
         raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', vpath, '-f', 's16le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True).stdout
         v = np.frombuffer(raw, dtype='<i2').reshape(-1, 2) / 32768.0
+        act = np.abs(v).mean(axis=1) > 0.01
+        vr = np.sqrt(np.mean(v[act] ** 2)) + 1e-9 if act.any() else 0.1
+        v = v * (10 ** (-17 / 20) / vr)
         i = int(VOFF * SR); j = min(N, i + len(v)); mixd[i:j] += v[:j - i] * 1.0
-    mixd = np.tanh(mixd * 1.05); mixd /= max(1e-9, np.abs(mixd).max()) / 0.93
+    pk = np.abs(mixd).max()
+    if pk > 0.95: mixd = np.tanh(mixd / pk * 1.2) / np.tanh(1.2) * 0.93
     wp = f'{ROOT}/tmp/{sid}.wav'
     w = wave.open(wp, 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mixd * 32767).astype('<i2').tobytes()); w.close()
     out = f'{ROOT}/out/{sid}.mp4'
